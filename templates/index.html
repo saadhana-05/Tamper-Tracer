@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>TamperTracer — AI Document Authenticity Scanner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+
+<body>
+
+  <div class="main-container">
+
+    <header class="header">
+      <h1 class="title">TamperTracer</h1>
+      <p class="subtitle"> Document Forgery & Authenticity Detector</p>
+    </header>
+
+    <section class="upload-section glass-card">
+      <h2>Upload Your Document</h2>
+      <p>Supported: <strong>PNG, JPG, JPEG, PDF</strong></p>
+
+      <div class="upload-box" id="uploadBox">
+        <input id="fileInput" type="file" accept=".png,.jpg,.jpeg,.pdf" />
+        <p>Click to choose a file or drag & drop</p>
+      </div>
+
+      <button id="uploadBtn" class="primary-btn">Analyze Document</button>
+    </section>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Analyzing your document… This may take a few seconds ⏳</p>
+    </div>
+
+    <section id="result" class="result-section hidden">
+      <h2>Scan Results</h2>
+      <div id="resultCards"></div>
+    </section>
+
+  </div>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>

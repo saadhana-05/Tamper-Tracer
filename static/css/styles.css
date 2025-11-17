@@ -1,0 +1,167 @@
+/* ------------------ */
+/* Global Styles      */
+/* ------------------ */
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(145deg, #1a1c2c, #23263a);
+  color: #f8f9fc;
+  padding: 30px;
+}
+
+.main-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ------------------ */
+/* Header             */
+/* ------------------ */
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* ------------------ */
+/* Glass Card         */
+/* ------------------ */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 16px;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  margin-bottom: 30px;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+/* ------------------ */
+/* Upload Box         */
+/* ------------------ */
+
+.upload-section h2 {
+  margin-bottom: 10px;
+}
+
+.upload-box {
+  border: 2px dashed rgba(255,255,255,0.3);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  margin: 20px 0;
+  cursor: pointer;
+  transition: 0.25s;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.upload-box:hover {
+  border-color: #00eaff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.upload-box p {
+  opacity: 0.9;
+}
+
+.upload-box input {
+  display: block;
+  margin: auto;
+  margin-bottom: 10px;
+}
+
+/* ------------------ */
+/* Buttons            */
+/* ------------------ */
+
+.primary-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #00eaff, #0088ff);
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #0a0f19;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* ------------------ */
+/* Loading Spinner    */
+/* ------------------ */
+
+.loading {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.spinner {
+  width: 45px;
+  height: 45px;
+  border: 5px solid #ffffff33;
+  border-top-color: #00eaff;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ------------------ */
+/* Result Section     */
+/* ------------------ */
+
+.result-section {
+  margin-top: 40px;
+}
+
+.result-card {
+  background: rgba(255,255,255,0.08);
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  gap: 16px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.result-left img {
+  width: 240px;
+  border-radius: 8px;
+}
+
+.result-right h3 {
+  margin-top: 0;
+}
+
+.small {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.hidden {
+  display: none;
+}
